@@ -18,9 +18,9 @@
 Keep an eye on the water just left of center. A trout jumps when you scroll during daylight.
 
 <p align="center">
-  <kbd>Space</kbd>&nbsp;Play&nbsp;or&nbsp;pause &emsp;
-  <kbd>←</kbd>&nbsp;<kbd>→</kbd>&nbsp;Step&nbsp;through&nbsp;time &emsp;
-  <kbd>Home</kbd>&nbsp;<kbd>End</kbd>&nbsp;Jump&nbsp;to&nbsp;either&nbsp;end &emsp;
+  <kbd>Space</kbd>&nbsp;Play/pause &emsp;
+  <kbd>←</kbd>&nbsp;<kbd>→</kbd>&nbsp;Step &emsp;
+  <kbd>Home</kbd>&nbsp;<kbd>End</kbd>&nbsp;Start/end &emsp;
   <kbd>F</kbd>&nbsp;Fullscreen
 </p>
 

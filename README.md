@@ -1,23 +1,45 @@
-# Alpine Light
+<h1 align="center">Alpine Light</h1>
 
-[Open the interactive landscape](https://comountainclimber.github.io/alpine-light/)
+<p align="center">
+  A mountain sunset you can rewind. &nbsp; <strong><a href="https://comountainclimber.github.io/alpine-light/">Try it live ↗</a></strong>
+</p>
 
-Scroll or swipe to carry the light across the mountain range. The moon switch changes the same scene from sunset to night and keeps your position on the timeline. Watch the left side of the lake for a jumping trout during daylight.
+<a href="https://comountainclimber.github.io/alpine-light/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/sunset.webp">
+    <img src="docs/alpine-light.webp" width="100%" alt="A time-lapse of sunlight sliding off the peaks as the moon rises over a lake and a warmly lit cabin.">
+  </picture>
+</a>
 
-Drag the timeline for fine control, or press **Space** to play or pause. The arrow keys step through time, **Home** and **End** jump to either end, and **F** toggles fullscreen on supported browsers.
+**Scroll or swipe** until the last patch of sunlight sits on the summit. Drag the timeline back to catch it again, or tap the moon to see the same ridge under the stars.
 
-## How it works
+Keep an eye on the water just left of center. A trout jumps when you scroll during daylight.
 
-- Three.js builds three ridgelines from elevation profiles. Procedural spurs and gullies break up the slopes. Each triangular face has its own lighting, with snow based on slope and elevation.
-- A horizon estimate at each vertex lets lower slopes fall into shadow first. Shaders animate the sky, clouds, moonlight and stars.
-- The trees use instanced geometry. The cabin, flock and trout are meshes generated in JavaScript.
-- A second camera reflects the scene across the lake. A water shader distorts this view with waves and adds expanding rings when the fish jumps.
+<p align="center">
+  <kbd>Space</kbd> Play or pause &nbsp; · &nbsp;
+  <kbd>←</kbd> <kbd>→</kbd> Step through time &nbsp; · &nbsp;
+  <kbd>Home</kbd> <kbd>End</kbd> Jump to either end &nbsp; · &nbsp;
+  <kbd>F</kbd> Fullscreen
+</p>
 
-## Run locally
+## How the light moves
 
-Open `index.html` in a WebGL 2 browser. The file includes the renderer, shaders and styles and works offline.
+![The same summit rendered as a wireframe, in golden sunlight, and in blue moonlight.](docs/ridgeline.webp)
 
-To work on the source, use Node.js 22 or later and Google Chrome.
+**Three.js and WebGL 2** render the scene in real time. JavaScript builds every mesh, down to the [birds’ wings](src/birds.js) and the [trout’s forked tail](src/fish.js). The [forest](src/valley.js) reuses a handful of pine shapes at different scales and angles.
+
+- **[The ridges](src/terrain.js)** start as three sets of summit heights. The terrain generator carves gullies into the slopes and estimates how much sky each point can see.
+- **[The light](src/light.js)** hits each triangle at a different angle. As the sun drops, the valley falls into shadow while the snow on the highest faces still glows.
+- **[The lake](src/main.js)** gets its reflection from a second camera below the waterline. A shader ripples the reflected trees and cabin lights, adding rings where the trout lands.
+
+## Run it locally
+
+Download [`index.html`](https://github.com/comountainclimber/alpine-light/raw/refs/heads/main/index.html) and open it in a WebGL 2 browser. The entire scene fits in one file and works offline.
+
+<details>
+<summary><strong>Build, test and publish</strong></summary>
+
+Use Node.js 22 or later and Google Chrome.
 
 ```sh
 npm ci
@@ -26,6 +48,8 @@ npm test
 npm start
 ```
 
-The preview listens at [127.0.0.1:4178](http://127.0.0.1:4178/). Tests use Playwright and save screenshots in `test-output/`. To test a hosted copy, pass its URL as an argument to `npm test --`.
+Open [the local preview](http://127.0.0.1:4178/). The Playwright tests save desktop and mobile screenshots in `test-output/`. To check the live site, run `npm test -- https://comountainclimber.github.io/alpine-light/`.
 
-GitHub Pages serves the root of the main branch. Rebuild and commit `index.html` with changes to `src/`.
+GitHub Pages serves the root of `main`. After editing `src/`, rebuild and commit `index.html` alongside the source changes.
+
+</details>

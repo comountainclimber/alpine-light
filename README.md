@@ -19,8 +19,8 @@ Keep an eye on the water just left of center. A trout jumps when you scroll duri
 
 <p align="center">
   <kbd>Space</kbd>&nbsp;Play/pause &emsp;
-  <kbd>←</kbd>&nbsp;<kbd>→</kbd>&nbsp;Step &emsp;
-  <kbd>Home</kbd>&nbsp;<kbd>End</kbd>&nbsp;Start/end &emsp;
+  <kbd>←</kbd>&nbsp;<kbd>→</kbd>&nbsp;Adjust&nbsp;time &emsp;
+  <kbd>Home / End</kbd>&nbsp;Start/finish &emsp;
   <kbd>F</kbd>&nbsp;Fullscreen
 </p>
 

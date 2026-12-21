@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171525">
+<title>An interactive mountain landscape</title>
+<link rel="icon" href="data:,">
+<style>/*CSS*/</style>
+</head>
+<body>
+<main>
+  <canvas aria-label="An alpine lake and a pine forest beneath snow-covered peaks. Scroll to move the sun or moon."></canvas>
+  <div class="shade"></div>
+  <header>
+    <button class="glass" id="mode" role="switch" aria-label="Dark mode" aria-checked="false" title="Switch to moonlight">
+      <span class="knob"></span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 1.7v2.1m0 16.4v2.1M1.7 12h2.1m16.4 0h2.1M4.7 4.7l1.5 1.5m11.6 11.6 1.5 1.5M4.7 19.3l1.5-1.5M17.8 6.2l1.5-1.5"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14A9.14 9.14 0 0 1 10 3.2 9.03 9.03 0 1 0 20.8 14Z"/></svg>
+    </button>
+  </header>
+  <footer>
+    <div class="row">
+      <div class="readout">
+        <button id="play" class="glass" title="Play time-lapse" aria-label="Play time-lapse">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path class="start" d="M7 4.82q0-1.47 1.38-.72L20 11.2q1.23.8 0 1.6L8.38 19.9Q7 20.65 7 19.18Z"/><path class="pause" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+        </button>
+        <div class="time"><span id="hour">6:42</span> <span id="period">PM</span></div>
+        <span id="stage">Golden hour</span>
+      </div>
+      <div id="hint">
+        <svg viewBox="0 0 18 26" aria-hidden="true"><rect x="2" y="1.5" width="14" height="23" rx="7"/><path d="M9 7v4"/></svg>
+        <span class="wheel">Scroll to change time</span><span class="swipe">Swipe to change time</span>
+      </div>
+      <div class="tools">
+        <button id="full" class="glass" title="Enter fullscreen" aria-label="Enter fullscreen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="expand" d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/><path class="shrink" d="M8 4v5H3m18 0h-5V4M3 15h5v5m8 0v-5h5"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="timeline">
+      <div class="track"><div class="fill"></div><div class="thumb"></div></div>
+      <input type="range" min="0" max="1000" value="300" id="slider" aria-label="Time of day">
+    </div>
+  </footer>
+  <p id="error" hidden>This landscape needs WebGL 2. Open it in a browser with graphics acceleration enabled.</p>
+  <noscript>Enable JavaScript to view this 3D landscape.</noscript>
+</main>
+<script>/*JS*/</script>
+</body>
+<!--LICENSE-->
+</html>

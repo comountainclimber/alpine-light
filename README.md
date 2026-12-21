@@ -1,25 +1,27 @@
 <h1 align="center">Alpine Light</h1>
 
 <p align="center">
-  A mountain sunset you can rewind. &nbsp; <strong><a href="https://comountainclimber.github.io/alpine-light/">Try it live ↗</a></strong>
+  A sunset you can rewind. &nbsp; <strong><a href="https://comountainclimber.github.io/alpine-light/">Try&nbsp;it&nbsp;live&nbsp;↗</a></strong>
 </p>
 
+<p align="center">
 <a href="https://comountainclimber.github.io/alpine-light/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="docs/sunset.webp">
     <img src="docs/alpine-light.webp" width="100%" alt="A time-lapse of sunlight sliding off the peaks as the moon rises over a lake and a warmly lit cabin.">
   </picture>
 </a>
+</p>
 
 **Scroll or swipe** until the last patch of sunlight sits on the summit. Drag the timeline back to catch it again, or tap the moon to see the same ridge under the stars.
 
 Keep an eye on the water just left of center. A trout jumps when you scroll during daylight.
 
 <p align="center">
-  <kbd>Space</kbd> Play or pause &nbsp; · &nbsp;
-  <kbd>←</kbd> <kbd>→</kbd> Step through time &nbsp; · &nbsp;
-  <kbd>Home</kbd> <kbd>End</kbd> Jump to either end &nbsp; · &nbsp;
-  <kbd>F</kbd> Fullscreen
+  <kbd>Space</kbd>&nbsp;Play&nbsp;or&nbsp;pause &emsp;
+  <kbd>←</kbd>&nbsp;<kbd>→</kbd>&nbsp;Step&nbsp;through&nbsp;time &emsp;
+  <kbd>Home</kbd>&nbsp;<kbd>End</kbd>&nbsp;Jump&nbsp;to&nbsp;either&nbsp;end &emsp;
+  <kbd>F</kbd>&nbsp;Fullscreen
 </p>
 
 ## How the light moves
